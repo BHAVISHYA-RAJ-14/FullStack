@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    { "id": 1, "title": "Configure JSON Server endpoints", "priority": "High", "completed": true },
+    { "id": 2, "title": "Build responsive login screen", "priority": "High", "completed": false },
+    { "id": 3, "title": "Refactor CSS grid utilities", "priority": "Medium", "completed": false },
+    { "id": 4, "title": "Write API integration docs", "priority": "Low", "completed": false },
+    { "id": 5, "title": "Review pull requests", "priority": "Medium", "completed": true },
+    { "id": 6, "title": "Clean up unused asset files", "priority": "Low", "completed": false }
+  ]
+}

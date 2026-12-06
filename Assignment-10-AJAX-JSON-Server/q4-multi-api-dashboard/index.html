@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q4 - Multi-API Dashboard (Fetch + Promise.all)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Multi-API Analytics Dashboard</h1>
+    <p>Loads /users, /orders, and /products simultaneously via Fetch + Promise.all (Port 3004)</p>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <button id="reloadBtn" type="button">Reload All APIs</button>
+      <button id="simulateFailBtn" type="button" class="secondary">Simulate Partial Failure</button>
+    </div>
+
+    <div id="warningBanner" class="warning-banner hidden" role="alert">
+      Some data could not be loaded.
+    </div>
+
+    <section class="metrics-grid" aria-label="Summary metrics">
+      <article class="metric-card">
+        <h2>Total Users</h2>
+        <div id="usersMetric" class="metric-value skeleton"></div>
+      </article>
+
+      <article class="metric-card">
+        <h2>Total Orders</h2>
+        <div id="ordersMetric" class="metric-value skeleton"></div>
+      </article>
+
+      <article class="metric-card">
+        <h2>Total Products</h2>
+        <div id="productsMetric" class="metric-value skeleton"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

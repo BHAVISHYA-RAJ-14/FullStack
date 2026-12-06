@@ -1,0 +1,16 @@
+{
+  "name": "assignment-10-ajax-json-server",
+  "version": "1.0.0",
+  "description": "Assignment 10: jQuery AJAX, XMLHttpRequest, Fetch Promise.all, and Axios with JSON Server on separate ports",
+  "scripts": {
+    "q1": "npx json-server --watch q1-live-search/db.json --port 3001 --static q1-live-search",
+    "q2": "npx json-server --watch q2-employee-status/db.json --port 3002 --static q2-employee-status",
+    "q3": "npx json-server --watch q3-task-manager/db.json --port 3003 --static q3-task-manager",
+    "q4": "npx json-server --watch q4-multi-api-dashboard/db.json --port 3004 --static q4-multi-api-dashboard",
+    "q5": "npx json-server --watch q5-college-timetable/db.json --port 3005 --static q5-college-timetable",
+    "q6": "npx json-server --watch q6-user-registration/db.json --port 3006 --static q6-user-registration"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

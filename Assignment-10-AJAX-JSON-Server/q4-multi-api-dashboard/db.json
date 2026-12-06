@@ -1,0 +1,23 @@
+{
+  "users": [
+    { "id": 1, "name": "Aarav Sharma", "role": "Admin" },
+    { "id": 2, "name": "Priya Nair", "role": "Member" },
+    { "id": 3, "name": "Rohan Verma", "role": "Member" },
+    { "id": 4, "name": "Sneha Kapoor", "role": "Editor" },
+    { "id": 5, "name": "Kabir Malhotra", "role": "Member" }
+  ],
+  "orders": [
+    { "id": 101, "userId": 1, "total": 3499 },
+    { "id": 102, "userId": 2, "total": 1299 },
+    { "id": 103, "userId": 3, "total": 24999 },
+    { "id": 104, "userId": 4, "total": 4799 },
+    { "id": 105, "userId": 5, "total": 1899 }
+  ],
+  "products": [
+    { "id": 1, "name": "Keyboard", "price": 3499 },
+    { "id": 2, "name": "Mouse", "price": 1299 },
+    { "id": 3, "name": "Monitor", "price": 24999 },
+    { "id": 4, "name": "Headphones", "price": 4799 },
+    { "id": 5, "name": "USB-C Hub", "price": 1899 }
+  ]
+}

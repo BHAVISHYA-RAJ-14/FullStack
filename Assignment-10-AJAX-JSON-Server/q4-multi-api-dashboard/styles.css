@@ -1,0 +1,23 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", sans-serif; background: #f1f5f9; color: #1e293b; }
+.page-header { background: #0f766e; color: #fff; text-align: center; padding: 1.75rem 1rem; }
+.container { max-width: 900px; margin: 2rem auto; padding: 0 1.25rem; }
+.toolbar { display: flex; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+button { background: #0f766e; color: #fff; border: none; border-radius: 8px; padding: 0.6rem 1rem; font-weight: 600; cursor: pointer; }
+button.secondary { background: #b45309; }
+.warning-banner { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; padding: 0.85rem 1rem; border-radius: 8px; margin-bottom: 1.25rem; font-weight: 600; }
+.hidden { display: none; }
+.metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+.metric-card { background: #fff; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06); text-align: center; }
+.metric-card h2 { font-size: 1.05rem; color: #475569; margin-bottom: 1rem; }
+.metric-value { font-size: 2.2rem; font-weight: 700; color: #0f766e; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: 200px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 400px 100%;
+  animation: shimmer 1.2s infinite linear;
+  border-radius: 8px;
+}
