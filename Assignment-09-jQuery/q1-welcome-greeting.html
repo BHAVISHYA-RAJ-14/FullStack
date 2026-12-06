@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q1 - Welcome Page Greeting</title>
+  <link rel="stylesheet" href="q1-welcome-greeting.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Welcome Portal</h1>
+    <p>Dynamic jQuery greeting and motivational board</p>
+  </header>
+
+  <main class="container">
+    <section class="greeting-card">
+      <h2 id="greetingText" title="Click me for an alert!">Loading greeting...</h2>
+      <p id="welcomeMessage">
+        Glad to have you here today! Explore your daily goals and stay focused.
+      </p>
+
+      <div class="btn-group">
+        <button id="changeGreetingBtn" type="button">Change Greeting</button>
+        <button id="toggleMessageBtn" type="button">Toggle Welcome Message</button>
+        <button id="resetGreetingBtn" type="button">Reset Time Greeting</button>
+      </div>
+    </section>
+
+    <section class="quotes-preview" aria-label="Motivational quote bank">
+      <h3>Quick Quote Presets (5 Inspirations)</h3>
+      <ul id="quotePresets">
+        <li data-quote="Small daily improvements lead to stunning results.">Consistent Progress</li>
+        <li data-quote="Code is read much more often than it is written.">Clean Craftsmanship</li>
+        <li data-quote="Every bug fixed is a lesson permanently learned.">Growth Mindset</li>
+        <li data-quote="Start where you are, use what you have, do what you can.">Take Action</li>
+        <li data-quote="Simplicity is the soul of efficiency.">Elegant Engineering</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q1</p>
+  </footer>
+
+  <script src="q1-welcome-greeting.js"></script>
+</body>
+</html>

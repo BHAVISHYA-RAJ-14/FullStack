@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q3 - Interactive FAQ</title>
+  <link rel="stylesheet" href="q3-interactive-faq.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Frequently Asked Questions</h1>
+    <p>Click a question to toggle its answer, double-click any question to collapse all, and focus inputs inside answers to highlight the parent question.</p>
+  </header>
+
+  <main class="container">
+    <section class="faq-list" aria-label="Interactive FAQ items">
+      <article class="faq-item">
+        <h2 class="faq-question">1. How do I reset my account password?</h2>
+        <div class="faq-answer">
+          <p>Go to Account Settings &rarr; Security and click "Send Reset Link" to receive an email token.</p>
+          <input type="text" class="feedback-input" placeholder="Need more help on this question? Type note..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">2. What payment methods are supported?</h2>
+        <div class="faq-answer">
+          <p>We support UPI, Visa/Mastercard debit and credit cards, net banking, and corporate invoicing.</p>
+          <input type="text" class="feedback-input" placeholder="Ask a follow-up question..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">3. Can I download invoices for tax filing?</h2>
+        <div class="faq-answer">
+          <p>Yes, PDF invoices with GST details are generated automatically under Billing History.</p>
+          <input type="text" class="feedback-input" placeholder="Enter billing query..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">4. How long does standard shipping take?</h2>
+        <div class="faq-answer">
+          <p>Metro deliveries arrive within 2–3 business days; other regions take 4–6 business days.</p>
+          <input type="text" class="feedback-input" placeholder="Enter PIN code note..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">5. What is your 30-day return policy?</h2>
+        <div class="faq-answer">
+          <p>Unused items in original packaging can be returned within 30 days for a full refund.</p>
+          <input type="text" class="feedback-input" placeholder="Add return feedback..." />
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q3</p>
+  </footer>
+
+  <script src="q3-interactive-faq.js"></script>
+</body>
+</html>

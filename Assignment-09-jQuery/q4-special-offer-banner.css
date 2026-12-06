@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header {
+  background-color: #9a3412;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.75rem 1rem;
+}
+
+.container {
+  flex: 1;
+  max-width: 960px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  background-color: #ea580c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c2410c;
+}
+
+.spotlight-box {
+  background-color: #1e293b;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.75rem;
+  text-align: center;
+}
+
+.spotlight-box h2 {
+  font-size: 1rem;
+  color: #fb923c;
+  margin-bottom: 0.75rem;
+}
+
+#spotlightStage {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spotlight-slide {
+  display: none;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.offer-banner {
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  border: 1px solid #fdba74;
+  border-left: 6px solid #ea580c;
+  border-radius: 10px;
+  padding: 1.1rem 1.35rem;
+  margin-bottom: 0.9rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.offer-banner h3 {
+  color: #9a3412;
+  margin-bottom: 0.25rem;
+}
+
+.page-footer {
+  background-color: #9a3412;
+  color: #fed7aa;
+  text-align: center;
+  padding: 1rem;
+}

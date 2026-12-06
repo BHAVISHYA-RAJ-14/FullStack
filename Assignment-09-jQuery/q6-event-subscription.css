@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.75rem 1rem;
+}
+
+.container {
+  flex: 1;
+  max-width: 920px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.add-topic-bar {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+#newTopicInput {
+  flex: 1;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+#addTopicBtn {
+  background-color: #2563eb;
+}
+
+.sub-btn {
+  background-color: #16a34a;
+}
+
+.unsub-btn {
+  background-color: #f59e0b;
+}
+
+.detach-btn {
+  background-color: #dc2626;
+}
+
+.success-banner {
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+#topicsList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.topic-item {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.topic-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.topic-name {
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.notif-badge {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.notif-badge.on {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.notif-badge.off {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.topic-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.page-footer {
+  background-color: #1e3a8a;
+  color: #bfdbfe;
+  text-align: center;
+  padding: 1rem;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q8 - Dynamic Blog Posts</title>
+  <link rel="stylesheet" href="q8-dynamic-blog-posts.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Blog Admin Panel</h1>
+    <p>Append, prepend, remove, tag with .before()/.after(), and highlight posts by keyword.</p>
+  </header>
+
+  <main class="container">
+    <section class="admin-controls" aria-label="Blog post actions">
+      <div class="input-row">
+        <input type="text" id="postTitleInput" placeholder="Post title..." />
+        <input type="text" id="postBodyInput" placeholder="Post summary..." />
+        <button id="addPostBtn" type="button">Add New Post</button>
+        <button id="prependFeaturedBtn" type="button">Prepend Featured Post</button>
+        <button id="removeLastBtn" type="button">Remove Last Post</button>
+      </div>
+
+      <div class="input-row">
+        <input type="text" id="tagInput" placeholder="Tag label (e.g., #JavaScript)" />
+        <button id="addTagBtn" type="button">Add Tags (.before / .after)</button>
+        <input type="text" id="keywordInput" placeholder="Highlight keyword (e.g., CSS)" />
+        <button id="highlightKeywordBtn" type="button">Highlight Keyword</button>
+      </div>
+    </section>
+
+    <section id="blogList" class="blog-list" aria-label="Published blog posts">
+      <article class="blog-post">
+        <h2>Mastering Semantic HTML5 Structure</h2>
+        <p>Semantic tags improve SEO rankings and screen-reader navigation.</p>
+      </article>
+
+      <article class="blog-post">
+        <h2>CSS Grid vs Flexbox in 2026</h2>
+        <p>Learn when to choose one-dimensional Flexbox versus two-dimensional CSS Grid.</p>
+      </article>
+
+      <article class="blog-post">
+        <h2>Getting Started with jQuery DOM Manipulation</h2>
+        <p>Select, traverse, and animate page elements cleanly with jQuery.</p>
+      </article>
+
+      <article class="blog-post">
+        <h2>Asynchronous JavaScript &amp; REST APIs</h2>
+        <p>Fetch and update remote JSON resources reliably in modern web apps.</p>
+      </article>
+
+      <article class="blog-post">
+        <h2>Responsive CSS Typography Best Practices</h2>
+        <p>Combine clamp() and relative units for effortless legibility across devices.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q8</p>
+  </footer>
+
+  <script src="q8-dynamic-blog-posts.js"></script>
+</body>
+</html>

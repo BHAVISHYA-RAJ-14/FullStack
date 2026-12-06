@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q6 - Event Subscription Panel</title>
+  <link rel="stylesheet" href="q6-event-subscription.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Event Subscription Panel</h1>
+    <p>Manage topic notifications, dynamically attach .on() handlers, and detach events with .off().</p>
+  </header>
+
+  <main class="container">
+    <section class="add-topic-bar" aria-label="Add new subscription topic">
+      <input type="text" id="newTopicInput" placeholder="Enter new event topic (e.g., AI Meetups)" />
+      <button id="addTopicBtn" type="button">Add Topic</button>
+    </section>
+
+    <div id="statusContainer" aria-live="polite"></div>
+
+    <section class="topics-panel" aria-label="Subscription topics">
+      <ul id="topicsList">
+        <li class="topic-item" data-topic="Webinars">
+          <div class="topic-info">
+            <span class="topic-name">Weekly Webinars</span>
+            <span class="notif-badge off">Notifications: Disabled</span>
+          </div>
+          <div class="topic-actions">
+            <button class="sub-btn" type="button">Subscribe</button>
+            <button class="unsub-btn" type="button">Unsubscribe</button>
+            <button class="detach-btn" type="button">Remove &amp; Detach (.off)</button>
+          </div>
+        </li>
+
+        <li class="topic-item" data-topic="Hackathons">
+          <div class="topic-info">
+            <span class="topic-name">Campus Hackathons</span>
+            <span class="notif-badge off">Notifications: Disabled</span>
+          </div>
+          <div class="topic-actions">
+            <button class="sub-btn" type="button">Subscribe</button>
+            <button class="unsub-btn" type="button">Unsubscribe</button>
+            <button class="detach-btn" type="button">Remove &amp; Detach (.off)</button>
+          </div>
+        </li>
+
+        <li class="topic-item" data-topic="Releases">
+          <div class="topic-info">
+            <span class="topic-name">Framework Releases</span>
+            <span class="notif-badge off">Notifications: Disabled</span>
+          </div>
+          <div class="topic-actions">
+            <button class="sub-btn" type="button">Subscribe</button>
+            <button class="unsub-btn" type="button">Unsubscribe</button>
+            <button class="detach-btn" type="button">Remove &amp; Detach (.off)</button>
+          </div>
+        </li>
+
+        <li class="topic-item" data-topic="Workshops">
+          <div class="topic-info">
+            <span class="topic-name">Live Coding Workshops</span>
+            <span class="notif-badge off">Notifications: Disabled</span>
+          </div>
+          <div class="topic-actions">
+            <button class="sub-btn" type="button">Subscribe</button>
+            <button class="unsub-btn" type="button">Unsubscribe</button>
+            <button class="detach-btn" type="button">Remove &amp; Detach (.off)</button>
+          </div>
+        </li>
+
+        <li class="topic-item" data-topic="Jobs">
+          <div class="topic-info">
+            <span class="topic-name">Internship Alerts</span>
+            <span class="notif-badge off">Notifications: Disabled</span>
+          </div>
+          <div class="topic-actions">
+            <button class="sub-btn" type="button">Subscribe</button>
+            <button class="unsub-btn" type="button">Unsubscribe</button>
+            <button class="detach-btn" type="button">Remove &amp; Detach (.off)</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q6</p>
+  </footer>
+
+  <script src="q6-event-subscription.js"></script>
+</body>
+</html>

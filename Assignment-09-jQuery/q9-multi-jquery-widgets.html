@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q9 - Multi-jQuery Widgets</title>
+  <link rel="stylesheet" href="q9-multi-jquery-widgets.css" />
+  <!-- Load jQuery Version 1 (1.12.4) and capture via noConflict(true) -->
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script>
+    var jq1 = jQuery.noConflict(true);
+  </script>
+  <!-- Load jQuery Version 2 (3.7.1) and capture via noConflict(true) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    var jq2 = jQuery.noConflict(true);
+  </script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Multi-jQuery Dashboard</h1>
+    <p>Running two isolated jQuery versions simultaneously via <code>jQuery.noConflict(true)</code>.</p>
+    <div id="versionStatus" class="version-bar"></div>
+  </header>
+
+  <main class="container">
+    <!-- Managed by jQuery Version 1 (jq1): Carousel Slider -->
+    <section class="panel" aria-label="Carousel widget">
+      <h2>Carousel Slider (Powered by jQuery v1)</h2>
+      <div class="carousel-box">
+        <div class="slide active">Slide 1: Analytics Overview</div>
+        <div class="slide">Slide 2: Cloud Cluster Health</div>
+        <div class="slide">Slide 3: API Latency Monitor</div>
+        <div class="slide">Slide 4: Security Audit Feed</div>
+        <div class="slide">Slide 5: Weekly Deployment Velocity</div>
+      </div>
+      <div class="carousel-controls">
+        <button id="prevSlideBtn" type="button">Previous</button>
+        <button id="nextSlideBtn" type="button">Next</button>
+      </div>
+    </section>
+
+    <!-- Managed by jQuery Version 1 (jq1): Active Widget Highlighting -->
+    <section class="panel" aria-label="Dashboard widgets">
+      <h2>Interactive Widgets (Active Highlight via jQuery v1 &amp; Tooltips via jQuery v2)</h2>
+      <div class="widget-grid">
+        <article class="widget-card active-widget" data-tooltip="Tracks active concurrent users">
+          <h3>Active Users</h3>
+          <p>1,420 online</p>
+        </article>
+        <article class="widget-card" data-tooltip="99.98% uptime over the past 30 days">
+          <h3>Uptime</h3>
+          <p>99.98%</p>
+        </article>
+        <article class="widget-card" data-tooltip="Average API response time in ms">
+          <h3>Latency</h3>
+          <p>42 ms</p>
+        </article>
+        <article class="widget-card" data-tooltip="Completed background jobs today">
+          <h3>Jobs Done</h3>
+          <p>8,391</p>
+        </article>
+        <article class="widget-card" data-tooltip="Remaining monthly cloud credits">
+          <h3>Credits</h3>
+          <p>$1,240</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Managed by jQuery Version 2 (jq2): Notification Modal -->
+    <section class="panel" aria-label="Notification modal controls">
+      <h2>Notification Modal (Powered by jQuery v2)</h2>
+      <button id="openModalBtn" type="button">Open System Notification</button>
+    </section>
+  </main>
+
+  <div id="notificationModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <h3 id="modalTitle">System Notification</h3>
+      <p>Both jQuery versions are running cleanly side by side without global symbol collisions.</p>
+      <button id="closeModalBtn" type="button">Dismiss</button>
+    </div>
+  </div>
+
+  <div id="customTooltip" class="tooltip-popup"></div>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q9</p>
+  </footer>
+
+  <script src="q9-multi-jquery-widgets.js"></script>
+</body>
+</html>

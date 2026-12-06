@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q7 - Search Courses</title>
+  <link rel="stylesheet" href="q7-search-courses.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Online Course Finder</h1>
+    <p>Real-time filtering with .keyup(), dynamic match highlights, and live course count.</p>
+  </header>
+
+  <main class="container">
+    <section class="search-bar" aria-label="Search courses">
+      <input type="text" id="courseSearch" placeholder="Search courses (e.g., React, Python, CSS)..." />
+      <button id="clearSearchBtn" type="button">Clear Search</button>
+    </section>
+
+    <p class="match-status">Showing <strong id="matchCount">6</strong> matching courses</p>
+
+    <section id="courseGrid" class="course-grid" aria-label="Available courses">
+      <article class="course-card">
+        <h2 class="course-title">Modern JavaScript &amp; ES6 Mastery</h2>
+        <p class="course-desc">Classes, promises, closures, and asynchronous architecture.</p>
+      </article>
+
+      <article class="course-card">
+        <h2 class="course-title">Responsive CSS Grid &amp; Flexbox</h2>
+        <p class="course-desc">Build mobile-first adaptive websites without external frameworks.</p>
+      </article>
+
+      <article class="course-card">
+        <h2 class="course-title">jQuery &amp; Interactive DOM Scripting</h2>
+        <p class="course-desc">Events, animations, AJAX calls, and plugin compatibility.</p>
+      </article>
+
+      <article class="course-card">
+        <h2 class="course-title">React Frontend Engineering</h2>
+        <p class="course-desc">Reusable components, state management, and REST API integration.</p>
+      </article>
+
+      <article class="course-card">
+        <h2 class="course-title">Node.js &amp; Express API Development</h2>
+        <p class="course-desc">Build scalable RESTful microservices and JSON APIs.</p>
+      </article>
+
+      <article class="course-card">
+        <h2 class="course-title">Python Data Science Foundations</h2>
+        <p class="course-desc">Data analysis, visualization, and clean algorithmic thinking.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q7</p>
+  </footer>
+
+  <script src="q7-search-courses.js"></script>
+</body>
+</html>

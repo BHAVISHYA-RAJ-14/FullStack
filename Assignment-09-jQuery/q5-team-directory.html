@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q5 - Team Members Directory</title>
+  <link rel="stylesheet" href="q5-team-directory.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Team Members Directory</h1>
+    <p>Explore managers, direct reports, departments, and sibling relationships via jQuery traversal.</p>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <button id="randomSiblingBtn" type="button">Highlight Random Employee's Siblings</button>
+      <button id="resetDirectoryBtn" type="button">Reset Highlights</button>
+    </div>
+
+    <section class="department-box" data-dept="Engineering">
+      <div class="dept-header">
+        <h2 class="department-title">Engineering Department (Click to highlight members)</h2>
+        <button class="collapse-team-btn" type="button">Collapse / Expand Team</button>
+      </div>
+
+      <div class="team-body">
+        <article class="manager-card" data-manager-id="m1">
+          <h3>Manager: Sneha Kapoor (VP Engineering)</h3>
+          <p class="hint">Click manager to highlight direct reports</p>
+        </article>
+
+        <ul class="employee-list">
+          <li class="employee-item" data-manager="m1">
+            <span class="emp-name">Aarav Mehta — Senior Backend Engineer</span>
+            <span class="contact-info">aarav@company.dev | Ext: 201</span>
+          </li>
+          <li class="employee-item" data-manager="m1">
+            <span class="emp-name">Divya Nair — Frontend Lead</span>
+            <span class="contact-info">divya@company.dev | Ext: 202</span>
+          </li>
+          <li class="employee-item" data-manager="m1">
+            <span class="emp-name">Rohan Verma — DevOps Engineer</span>
+            <span class="contact-info">rohan@company.dev | Ext: 203</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="department-box" data-dept="Design">
+      <div class="dept-header">
+        <h2 class="department-title">Product &amp; Design Department (Click to highlight members)</h2>
+        <button class="collapse-team-btn" type="button">Collapse / Expand Team</button>
+      </div>
+
+      <div class="team-body">
+        <article class="manager-card" data-manager-id="m2">
+          <h3>Manager: Vikram Rao (Head of Design)</h3>
+          <p class="hint">Click manager to highlight direct reports</p>
+        </article>
+
+        <ul class="employee-list">
+          <li class="employee-item" data-manager="m2">
+            <span class="emp-name">Meera Joshi — UI/UX Designer</span>
+            <span class="contact-info">meera@company.dev | Ext: 301</span>
+          </li>
+          <li class="employee-item" data-manager="m2">
+            <span class="emp-name">Kabir Malhotra — Design Systems Specialist</span>
+            <span class="contact-info">kabir@company.dev | Ext: 302</span>
+          </li>
+          <li class="employee-item" data-manager="m2">
+            <span class="emp-name">Ananya Iyer — UX Researcher</span>
+            <span class="contact-info">ananya@company.dev | Ext: 303</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q5</p>
+  </footer>
+
+  <script src="q5-team-directory.js"></script>
+</body>
+</html>

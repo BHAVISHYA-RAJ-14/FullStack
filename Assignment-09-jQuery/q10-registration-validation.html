@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q10 - Registration Form Validation</title>
+  <link rel="stylesheet" href="q10-registration-validation.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>User Registration</h1>
+    <p>Client-side validation with email uniqueness check and dynamic border feedback.</p>
+  </header>
+
+  <main class="container">
+    <section class="form-card">
+      <form id="registrationForm" novalidate>
+        <div class="field-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" />
+          <small class="error-msg" id="nameError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" />
+          <small class="error-msg" id="emailError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="password">Password (min 8 characters)</label>
+          <input type="password" id="password" placeholder="Minimum 8 characters" />
+          <small class="error-msg" id="passwordError"></small>
+        </div>
+
+        <button type="submit">Register Account</button>
+      </form>
+
+      <div id="formFeedback" class="feedback-box" aria-live="polite"></div>
+
+      <aside class="existing-emails">
+        <h2>Already Registered Emails (Uniqueness Check):</h2>
+        <ul id="registeredEmailList">
+          <li>alice@example.com</li>
+          <li>bob@example.com</li>
+          <li>charlie@example.com</li>
+          <li>priya@example.com</li>
+          <li>rohan@example.com</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q10</p>
+  </footer>
+
+  <script src="q10-registration-validation.js"></script>
+</body>
+</html>

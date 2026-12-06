@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q4 - Special Offer Banner</title>
+  <link rel="stylesheet" href="q4-special-offer-banner.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Special Offer Banners</h1>
+    <p>Control promotional banners manually or watch the spotlight rotate every 5 seconds.</p>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Banner controls">
+      <button id="hideBtn" type="button">Hide Selected Banner</button>
+      <button id="showBtn" type="button">Show All Banners</button>
+      <button id="slideUpBtn" type="button">Slide Up Banners</button>
+      <button id="slideDownBtn" type="button">Slide Down Banners</button>
+      <button id="fadeOutBtn" type="button">Fade Out Banners</button>
+      <button id="fadeInBtn" type="button">Fade In Banners</button>
+    </section>
+
+    <section class="spotlight-box" aria-label="Auto-rotating banner spotlight">
+      <h2>Auto-Rotating Spotlight (Every 5s)</h2>
+      <div id="spotlightStage">
+        <div class="spotlight-slide">Flash Sale: Flat 40% Off Full-Stack Courses!</div>
+        <div class="spotlight-slide">Weekend Deal: Buy 1 Get 1 Free on Accessories!</div>
+        <div class="spotlight-slide">Student Special: Extra 20% Off With Campus ID!</div>
+        <div class="spotlight-slide">Free Express Shipping on Orders Above Rs. 999!</div>
+        <div class="spotlight-slide">Loyalty Bonus: Earn 2x Reward Points Today!</div>
+      </div>
+    </section>
+
+    <section class="banner-list" aria-label="Individual promotional banners">
+      <article class="offer-banner" data-banner="1">
+        <div>
+          <h3>Banner 1: Monsoon Mega Sale</h3>
+          <p>Up to 50% off laptops &amp; monitors.</p>
+        </div>
+        <button class="hide-single-btn" type="button">Hide</button>
+      </article>
+
+      <article class="offer-banner" data-banner="2">
+        <div>
+          <h3>Banner 2: Early Bird Bundle</h3>
+          <p>Save Rs. 2,000 on keyboard + mouse combos.</p>
+        </div>
+        <button class="hide-single-btn" type="button">Hide</button>
+      </article>
+
+      <article class="offer-banner" data-banner="3">
+        <div>
+          <h3>Banner 3: Free Cloud Credits</h3>
+          <p>Get Rs. 1,500 starter credits on annual plans.</p>
+        </div>
+        <button class="hide-single-btn" type="button">Hide</button>
+      </article>
+
+      <article class="offer-banner" data-banner="4">
+        <div>
+          <h3>Banner 4: Midnight Tech Drop</h3>
+          <p>Limited edition mechanical switches live at 9 PM.</p>
+        </div>
+        <button class="hide-single-btn" type="button">Hide</button>
+      </article>
+
+      <article class="offer-banner" data-banner="5">
+        <div>
+          <h3>Banner 5: Referral Reward</h3>
+          <p>Invite a friend and both receive Rs. 500 vouchers.</p>
+        </div>
+        <button class="hide-single-btn" type="button">Hide</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Assignment 9 — jQuery Q4</p>
+  </footer>
+
+  <script src="q4-special-offer-banner.js"></script>
+</body>
+</html>
