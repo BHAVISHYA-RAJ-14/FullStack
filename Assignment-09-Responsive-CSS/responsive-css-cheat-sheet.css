@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header {
+  background-color: #1e1b4b;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.page-header h1 {
+  margin-bottom: 0.4rem;
+}
+
+.page-header p {
+  color: #c7d2fe;
+}
+
+.container {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+/* 3 columns on wide screens */
+.cheat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.cheat-box {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  border-left: 5px solid #4f46e5;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.cheat-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(79, 70, 229, 0.16);
+  border-left-color: #06b6d4;
+}
+
+.cheat-box h2 {
+  font-size: 1.2rem;
+  color: #3730a3;
+  margin-bottom: 0.65rem;
+}
+
+.cheat-value p {
+  color: #475569;
+  margin-bottom: 0.85rem;
+  line-height: 1.55;
+}
+
+.cheat-value code {
+  display: block;
+  background-color: #0f172a;
+  color: #38bdf8;
+  padding: 0.65rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  overflow-x: auto;
+}
+
+.page-footer {
+  background-color: #1e1b4b;
+  color: #c7d2fe;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* 2 columns on medium screens */
+@media (max-width: 980px) {
+  .cheat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Below 700px: stacked rows with heading as key and description/code as value */
+@media (max-width: 700px) {
+  .cheat-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .cheat-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .cheat-box h2 {
+    flex: 0 0 130px;
+    margin-bottom: 0;
+    font-size: 1rem;
+  }
+
+  .cheat-value {
+    flex: 1;
+    min-width: 0;
+  }
+}

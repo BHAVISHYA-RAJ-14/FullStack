@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Dashboard Summary</title>
+  <link rel="stylesheet" href="responsive-dashboard-summary.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <header class="dash-header">
+      <h1>CSS Learning Dashboard</h1>
+      <span class="status-pill">Responsive Grid Active</span>
+    </header>
+
+    <aside class="dash-sidebar" aria-label="Dashboard navigation">
+      <h2>Topics</h2>
+      <nav>
+        <ul>
+          <li><a href="#filters">CSS Filters</a></li>
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#media-queries">Media Queries</a></li>
+          <li><a href="#cheatsheet">Cheat Sheets</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="dash-main">
+      <section class="cards-grid" aria-label="Summary cards">
+        <article class="dash-card" id="filters">
+          <h2>Filters</h2>
+          <p>Transform images visually using blur, grayscale, sepia, contrast, and hue-rotate with smooth hover restoration.</p>
+          <a href="responsive-image-filter-gallery.html" class="card-link">Open Filter Gallery &rarr;</a>
+        </article>
+
+        <article class="dash-card" id="typography">
+          <h2>Typography</h2>
+          <p>Scale headings and body text fluidly using <code>clamp()</code> and viewport units for effortless legibility.</p>
+          <a href="responsive-typography.html" class="card-link">Open Typography Demo &rarr;</a>
+        </article>
+
+        <article class="dash-card" id="media-queries">
+          <h2>Media Queries</h2>
+          <p>Adapt multi-column Flexbox and Grid interfaces cleanly across desktop, tablet, and mobile breakpoints.</p>
+          <a href="responsive-cards-with-media-queries.html" class="card-link">Open Breakpoints Demo &rarr;</a>
+        </article>
+
+        <article class="dash-card" id="cheatsheet">
+          <h2>Cheat Sheet Links</h2>
+          <p>Review concise syntax examples for responsive CSS layouts, filters, and adaptive grids in one place.</p>
+          <a href="responsive-css-cheat-sheet.html" class="card-link">Open Cheat Sheet &rarr;</a>
+        </article>
+      </section>
+    </main>
+
+    <footer class="dash-footer">
+      <p>&copy; 2026 Responsive Dashboard Summary</p>
+    </footer>
+  </div>
+</body>
+</html>

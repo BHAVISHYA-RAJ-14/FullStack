@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header {
+  background-color: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.page-header h1 {
+  margin-bottom: 0.4rem;
+}
+
+.page-header p {
+  color: #cbd5e1;
+}
+
+.container {
+  flex: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+/* Side-by-side layout on desktop */
+.comparison-pair {
+  display: flex;
+  gap: 2rem;
+}
+
+.compare-card {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.compare-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right image starts with CSS filter; smoothly fades out on hover */
+.after-img {
+  filter: brightness(130%) contrast(155%) saturate(160%);
+  transition: filter 0.6s ease;
+}
+
+.compare-card:hover .after-img {
+  filter: none;
+}
+
+.compare-card figcaption {
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  color: #334155;
+}
+
+.compare-card code {
+  background-color: #e2e8f0;
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.page-footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Below 700px, stack both images vertically with captions */
+@media (max-width: 700px) {
+  .comparison-pair {
+    flex-direction: column;
+  }
+
+  .compare-card img {
+    height: 240px;
+  }
+}

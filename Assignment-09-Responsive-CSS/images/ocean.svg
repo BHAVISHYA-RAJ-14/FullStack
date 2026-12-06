@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff512f"/>
+      <stop offset="60%" stop-color="#f09819"/>
+      <stop offset="100%" stop-color="#ffd194"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sunset)"/>
+  <circle cx="300" cy="230" r="65" fill="#fff3b0"/>
+  <rect y="250" width="600" height="150" fill="#005f73"/>
+  <path d="M0 285 Q150 265 300 285 T600 285 L600 400 L0 400 Z" fill="#0a9396" opacity="0.7"/>
+  <path d="M0 325 Q150 305 300 325 T600 325 L600 400 L0 400 Z" fill="#94d2bd" opacity="0.5"/>
+</svg>

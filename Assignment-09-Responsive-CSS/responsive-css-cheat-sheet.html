@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive CSS Cheat Sheet</title>
+  <link rel="stylesheet" href="responsive-css-cheat-sheet.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Responsive CSS Cheat Sheet</h1>
+    <p>Quick reference for filters, media queries, grids, and fluid typography.</p>
+  </header>
+
+  <main class="container">
+    <section class="cheat-grid" aria-label="CSS concepts reference">
+      <article class="cheat-box">
+        <h2>Filters</h2>
+        <div class="cheat-value">
+          <p>Apply visual effects directly to images and elements.</p>
+          <code>filter: grayscale(100%) blur(2px);</code>
+        </div>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Media Queries</h2>
+        <div class="cheat-value">
+          <p>Apply layout rules conditionally based on viewport width.</p>
+          <code>@media (max-width: 700px) { ... }</code>
+        </div>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Responsive Design</h2>
+        <div class="cheat-value">
+          <p>Combine auto-fit grids with flexible min-max track sizing.</p>
+          <code>grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));</code>
+        </div>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Typography</h2>
+        <div class="cheat-value">
+          <p>Scale text smoothly between minimum and maximum bounds.</p>
+          <code>font-size: clamp(1rem, 2.5vw, 2rem);</code>
+        </div>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Flexbox Wrapping</h2>
+        <div class="cheat-value">
+          <p>Allow items to flow cleanly onto new lines on smaller screens.</p>
+          <code>display: flex; flex-wrap: wrap; gap: 1rem;</code>
+        </div>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Flexible Media</h2>
+        <div class="cheat-value">
+          <p>Prevent images from overflowing narrow containers.</p>
+          <code>img { max-width: 100%; height: auto; }</code>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 CSS Quick Reference</p>
+  </footer>
+</body>
+</html>

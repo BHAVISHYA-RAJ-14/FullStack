@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filter Comparison Layout</title>
+  <link rel="stylesheet" href="filter-comparison-layout.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Before &amp; After Filter Comparison</h1>
+    <p>Hover over the filtered image on the right to fade the CSS filter away smoothly.</p>
+  </header>
+
+  <main class="container">
+    <section class="comparison-pair" aria-label="Image filter comparison">
+      <figure class="compare-card">
+        <img src="images/mountain.svg" alt="Original alpine mountain landscape" class="before-img" />
+        <figcaption>Before — Original Unfiltered Image</figcaption>
+      </figure>
+
+      <figure class="compare-card">
+        <img src="images/mountain.svg" alt="Filtered alpine mountain landscape" class="after-img" />
+        <figcaption>After — <code>brightness(130%) contrast(155%) saturate(160%)</code> (Hover to restore)</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Filter Comparison Demo</p>
+  </footer>
+</body>
+</html>

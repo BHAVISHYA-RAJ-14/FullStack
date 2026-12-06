@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Simple load animation */
+@keyframes dashboardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* CSS Grid shell for Header, Sidebar, Main Content, and Footer */
+.dashboard-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+}
+
+.dash-header {
+  grid-area: header;
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1.15rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.status-pill {
+  background-color: #0284c7;
+  color: #ffffff;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.dash-sidebar {
+  grid-area: sidebar;
+  background-color: #1e293b;
+  color: #e2e8f0;
+  padding: 1.75rem 1.25rem;
+}
+
+.dash-sidebar h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  margin-bottom: 1rem;
+}
+
+.dash-sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.dash-sidebar a {
+  display: block;
+  color: #e2e8f0;
+  text-decoration: none;
+  padding: 0.55rem 0.8rem;
+  border-radius: 8px;
+  transition: background-color 0.25s ease;
+}
+
+.dash-sidebar a:hover {
+  background-color: #334155;
+  color: #38bdf8;
+}
+
+.dash-main {
+  grid-area: main;
+  padding: 2rem;
+  animation: dashboardEnter 0.65s ease-out;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.dash-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Scale up slightly with shadow effect on hover */
+.dash-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.14);
+}
+
+.dash-card h2 {
+  color: #0f172a;
+  font-size: 1.25rem;
+  margin-bottom: 0.65rem;
+}
+
+.dash-card p {
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.card-link {
+  color: #0284c7;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+.dash-footer {
+  grid-area: footer;
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Below 750px: sidebar shifts to top and content stacks below */
+@media (max-width: 750px) {
+  .dashboard-shell {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "header"
+      "sidebar"
+      "main"
+      "footer";
+  }
+
+  .dash-sidebar ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .dash-main {
+    padding: 1.25rem;
+  }
+}

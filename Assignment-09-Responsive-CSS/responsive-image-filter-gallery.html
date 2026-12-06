@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Filter Gallery</title>
+  <link rel="stylesheet" href="responsive-image-filter-gallery.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Responsive Image Filter Gallery</h1>
+    <p>Hover over any landscape to smoothly remove its CSS filter effect.</p>
+  </header>
+
+  <main>
+    <section class="gallery-section" aria-label="Filtered scenic gallery">
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="images/mountain.svg" alt="Snowy alpine mountain peaks" class="filter-blur" />
+          <figcaption>Alpine Peaks — <code>blur(4px)</code></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="images/ocean.svg" alt="Warm sunset over ocean waves" class="filter-grayscale" />
+          <figcaption>Ocean Sunset — <code>grayscale(100%)</code></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="images/forest.svg" alt="Evergreen pine forest valley" class="filter-sepia" />
+          <figcaption>Pine Forest — <code>sepia(90%)</code></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="images/city.svg" alt="Illuminated night city skyline" class="filter-brightness" />
+          <figcaption>Night Skyline — <code>brightness(145%)</code></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="images/desert.svg" alt="Golden desert dunes at dusk" class="filter-contrast" />
+          <figcaption>Desert Dunes — <code>contrast(180%)</code></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="images/aurora.svg" alt="Northern lights over mountains" class="filter-hue" />
+          <figcaption>Northern Lights — <code>hue-rotate(150deg)</code></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Responsive CSS Gallery Showcase</p>
+  </footer>
+</body>
+</html>

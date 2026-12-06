@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="desertSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7e5f"/>
+      <stop offset="100%" stop-color="#feb47b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#desertSky)"/>
+  <circle cx="150" cy="110" r="45" fill="#fff1c9"/>
+  <path d="M0 290 Q180 210 360 280 T600 260 L600 400 L0 400 Z" fill="#e07a5f"/>
+  <path d="M0 330 Q200 270 420 335 T600 310 L600 400 L0 400 Z" fill="#b5651d"/>
+</svg>

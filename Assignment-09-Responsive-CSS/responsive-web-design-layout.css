@@ -1,0 +1,133 @@
+/* Global box-sizing and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header with logo left and nav links right using Flexbox */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 2rem;
+  background-color: #1e293b;
+  color: #ffffff;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #38bdf8;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* Main area */
+.main-content {
+  flex: 1;
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.intro h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.75rem;
+  color: #0f172a;
+}
+
+.intro p {
+  color: #475569;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Three horizontal feature boxes using Flexbox */
+.features-row {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+
+.feature-box {
+  flex: 1;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-box h2 {
+  font-size: 1.25rem;
+  color: #0284c7;
+  margin-bottom: 0.75rem;
+}
+
+.feature-box p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Scale up slightly on hover */
+.feature-box:hover {
+  transform: scale(1.04);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+
+/* Centered footer at bottom */
+.site-footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1.25rem;
+  margin-top: auto;
+}
+
+/* Below 750px, stack feature boxes vertically */
+@media (max-width: 750px) {
+  .site-header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .features-row {
+    flex-direction: column;
+  }
+}

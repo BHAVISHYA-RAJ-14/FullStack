@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Design Principles Summary</title>
+  <link rel="stylesheet" href="responsive-design-principles-summary.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Core Principles of Responsive Design</h1>
+    <p>Hover each pillar to highlight its definition and CSS pattern.</p>
+  </header>
+
+  <main class="container">
+    <section class="principles-grid" aria-label="Three responsive design pillars">
+      <article class="principle-box">
+        <h2>Fluid Layouts</h2>
+        <p>
+          Replace rigid pixel widths with percentage, viewport, or fractional Grid tracks so
+          containers expand and contract smoothly across screen sizes.
+        </p>
+        <pre><code>.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}</code></pre>
+      </article>
+
+      <article class="principle-box">
+        <h2>Flexible Media</h2>
+        <p>
+          Constrain images and embedded media relative to their parent container so visuals never
+          cause horizontal overflow on narrow viewports.
+        </p>
+        <pre><code>img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}</code></pre>
+      </article>
+
+      <article class="principle-box">
+        <h2>Breakpoints</h2>
+        <p>
+          Use CSS media queries to adapt column counts, spacing, and typography when content
+          needs room at key screen widths.
+        </p>
+        <pre><code>@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Responsive Web Principles</p>
+  </footer>
+</body>
+</html>

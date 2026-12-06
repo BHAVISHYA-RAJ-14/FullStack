@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fade-in animation on page load */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header {
+  background-color: #0f766e;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.page-header h1 {
+  margin-bottom: 0.4rem;
+}
+
+.container {
+  flex: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+/* Flexbox layout for three profile cards */
+.profile-grid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.profile-card {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  animation: fadeInUp 0.8s ease forwards;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.profile-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.35s ease;
+}
+
+.avatar-gray {
+  filter: grayscale(100%);
+}
+
+.avatar-sepia {
+  filter: sepia(85%);
+}
+
+.avatar-contrast {
+  filter: grayscale(70%) contrast(130%);
+}
+
+/* Remove filter and lift card on hover */
+.profile-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.16);
+}
+
+.profile-card:hover img {
+  filter: none;
+}
+
+.profile-info {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.profile-info h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.role {
+  color: #0f766e;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.profile-info p:last-child {
+  color: #475569;
+  line-height: 1.5;
+}
+
+.page-footer {
+  background-color: #0f766e;
+  color: #ccfbf1;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Stack cards vertically below 800px */
+@media (max-width: 800px) {
+  .profile-grid {
+    flex-direction: column;
+  }
+}

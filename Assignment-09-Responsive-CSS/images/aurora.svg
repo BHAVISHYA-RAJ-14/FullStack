@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#aurora)"/>
+  <path d="M40 160 Q180 40 310 140 T560 90" stroke="#00f5d4" stroke-width="28" fill="none" opacity="0.65"/>
+  <path d="M20 200 Q170 90 320 180 T580 140" stroke="#9b5de5" stroke-width="22" fill="none" opacity="0.5"/>
+  <polygon points="0,400 150,250 310,400" fill="#0b132b"/>
+  <polygon points="220,400 420,230 600,400" fill="#1c2541"/>
+</svg>

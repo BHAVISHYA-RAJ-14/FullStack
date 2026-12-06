@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combined Responsive Web Demo</title>
+  <link rel="stylesheet" href="combined-responsive-web-demo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">DesignCraft</div>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#overview">Responsive Guide</a></li>
+        <li><a href="#cheatsheet">Cheat Sheet</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-grid">
+    <section class="panel gallery-panel" id="gallery">
+      <h2>Filtered Image Gallery</h2>
+      <div class="mini-gallery">
+        <figure>
+          <img src="images/mountain.svg" alt="Alpine mountains" class="f-sepia" />
+          <figcaption>Mountains</figcaption>
+        </figure>
+        <figure>
+          <img src="images/ocean.svg" alt="Sunset over ocean" class="f-gray" />
+          <figcaption>Ocean</figcaption>
+        </figure>
+        <figure>
+          <img src="images/aurora.svg" alt="Northern lights" class="f-contrast" />
+          <figcaption>Aurora</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel text-panel" id="overview">
+      <h2>Why Responsive Design Matters</h2>
+      <p>
+        Modern web traffic spans smartphones, tablets, laptops, and ultra-wide monitors.
+        By pairing semantic HTML5 structure with Flexbox navigation, CSS Grid page layouts,
+        fluid typography via <code>clamp()</code>, and smooth transitions, a single codebase
+        delivers clarity and speed across every device without relying on JavaScript.
+      </p>
+      <p>
+        Media queries gracefully reorganize multi-column grids into readable vertical stacks
+        whenever screen width drops below 700px.
+      </p>
+    </section>
+
+    <aside class="panel cheat-panel" id="cheatsheet">
+      <h2>Cheat Sheet Preview</h2>
+      <ul class="cheat-list">
+        <li><strong>Flexbox Header:</strong> <code>justify-content: space-between;</code></li>
+        <li><strong>Grid Layout:</strong> <code>grid-template-columns: 2fr 1fr;</code></li>
+        <li><strong>Fluid Type:</strong> <code>clamp(1rem, 2vw, 1.5rem);</code></li>
+        <li><strong>Hover Effect:</strong> <code>filter: none; transform: translateY(-4px);</code></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <p>Contact: hello@designcraft.dev | +91 98765 43210 | Bengaluru, India</p>
+  </footer>
+</body>
+</html>
