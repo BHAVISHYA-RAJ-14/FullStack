@@ -1,0 +1,10 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.carousel-img {
+  height: 400px;
+  object-fit: cover;
+}

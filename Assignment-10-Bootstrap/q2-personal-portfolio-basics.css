@@ -1,0 +1,15 @@
+/* Constrain profile avatar and contact card width cleanly */
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 4px solid #0d6efd;
+}
+
+.bio-text {
+  max-width: 600px;
+}
+
+.contact-card {
+  max-width: 640px;
+}
